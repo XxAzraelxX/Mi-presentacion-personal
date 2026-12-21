@@ -14,6 +14,7 @@ La web cuenta con las siguientes secciones principales:
 - **Educación:** Detalle de mi formación académica y títulos obtenidos.
 - **Logros y Cursos:** Certificaciones y cursos destacados (Firebase, Oracle, .NET, Cisco, Algar Tech, etc.).
 - **Tecnologías que domino:** Logos visuales de las tecnologías y lenguajes con los que trabajo.
+- **Portafolio de proyectos:** Tarjetas con páginas de detalle y demostraciones interactivas de proyectos alojados en Vercel.
 - **Formulario de contacto:** Envía mensajes directamente a mi correo de manera segura (usando Formspree).
 - **Descarga de CV:** Botón directo para descargar mi hoja de vida en PDF.
 - **Modo oscuro/claro:** Cambia el tema visual en tiempo real desde cualquier sección.
@@ -36,6 +37,7 @@ El proyecto está estructurado de la siguiente manera:
 
 /mi-presentacion-web
 |-- index.html # Página principal con presentación general
+|-- proyecto.html # Plantilla de detalle de proyectos
 |-- codeFirebase.html # Detalle del curso de Firebase
 |-- codeOracle.html # Detalle del curso Oracle Database Administrator
 |-- codeNET.html # Detalle del curso .NET con C#
@@ -43,12 +45,15 @@ El proyecto está estructurado de la siguiente manera:
 |-- codeAlgarth.html # Detalle del Semillero Algar Tech
 |-- css/
 | |-- styles.css # Estilos globales de la página
+| |-- portfolio.css # Estilos de tarjetas y demostraciones
 |-- images/
 | |-- foto-perfil.jpg # Foto de perfil
 | |-- certificados/ # Certificados obtenidos
 | |-- HojaDeVidaJUANDAVIDCIFUENTESL #CV
 |-- js/
 | |-- script.js # Código JavaScript para la interactividad
+| |-- projects.js # Catálogo editable de proyectos
+| |-- portfolio.js # Tarjetas y detalle de proyectos
 
 
 ## 🚀 Cómo usar o ver el portafolio
@@ -59,6 +64,12 @@ El proyecto está estructurado de la siguiente manera:
 ### Requisitos
 
 Solo necesitas un navegador moderno. No se requiere servidor ni instalación especial.
+
+---
+
+## Agregar un proyecto al portafolio
+
+Añade un objeto al catálogo `js/projects.js` con un `id` único, título, resumen, descripción, características y URL HTTPS pública. Las tarjetas y las páginas de detalle se generan automáticamente. La aplicación se carga en un iframe y siempre existe un enlace para abrirla directamente. Si un proyecto bloquea la integración mediante sus cabeceras de seguridad o requiere autenticación, la vista independiente puede ser necesaria.
 
 ---
 

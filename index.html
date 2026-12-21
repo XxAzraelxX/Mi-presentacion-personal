@@ -6,6 +6,7 @@
   <title>Presentación Profesional</title>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet" />
   <link href="css/styles.css" rel="stylesheet" />
+  <link href="css/portfolio.css" rel="stylesheet" />
 </head>
 <body>
   <!-- Barra de navegación -->
@@ -18,6 +19,7 @@
         <a href="#education">Educación</a>
         <a href="#achievements">Certificados</a>
         <a href="#technologies">Tecnologías</a>
+        <a href="#portfolio">Portafolio</a>
         <a href="#contacto">Contacto</a>
       </div>
     </nav>
@@ -150,6 +152,13 @@
       </div>
     </section>
 
+    <!-- Portafolio de proyectos -->
+    <section id="portfolio" class="animate fade-in-up" aria-labelledby="portfolio-title">
+      <h2 id="portfolio-title">Portafolio de proyectos</h2>
+      <div class="cards project-cards" id="projectCards"></div>
+      <noscript><p>Activa JavaScript para consultar los detalles de los proyectos.</p></noscript>
+    </section>
+
     <!-- Formulario de contacto -->
     <section id="contacto" class="contact-section animate fade-in-up" aria-label="Formulario de contacto">
       <h2>Contáctame</h2>
@@ -187,5 +196,7 @@
   
   <!-- JS Navegación, animaciones, modo oscuro y validación de formulario -->
   <script src="js/script.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/portfolio.js"></script>
 </body>
 </html>
