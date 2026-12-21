@@ -67,12 +67,6 @@ Solo necesitas un navegador moderno. No se requiere servidor ni instalación esp
 
 ---
 
-## Agregar un proyecto al portafolio
-
-Añade un objeto al catálogo `js/projects.js` con un `id` único, título, resumen, descripción, características y URL HTTPS pública. Las tarjetas y las páginas de detalle se generan automáticamente. La aplicación se carga en un iframe y siempre existe un enlace para abrirla directamente. Si un proyecto bloquea la integración mediante sus cabeceras de seguridad o requiere autenticación, la vista independiente puede ser necesaria.
-
----
-
 ## 🤝 Contribuciones
 
 ¿Te gustaría sugerir mejoras o reportar un error?
