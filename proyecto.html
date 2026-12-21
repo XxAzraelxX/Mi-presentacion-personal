@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Proyecto | Mi Presentación</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link href="css/styles.css" rel="stylesheet" />
+  <link href="css/portfolio.css" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <nav aria-label="Navegación principal">
+      <a href="index.html" class="logo">Mi Presentación</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-controls="navLinks" aria-expanded="false">&#9776;</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html#portfolio">Portafolio</a>
+        <a href="index.html#contacto">Contacto</a>
+      </div>
+    </nav>
+  </header>
+  <main class="project-detail">
+    <a href="index.html#portfolio" class="project-back">← Volver al portafolio</a>
+    <article id="projectDetail" hidden aria-labelledby="projectTitle">
+      <h1 id="projectTitle"></h1>
+      <p id="projectDescription"></p>
+      <h2>Características principales</h2>
+      <ul id="projectFeatures"></ul>
+      <section class="project-demo" aria-labelledby="demoTitle">
+        <h2 id="demoTitle">Demostración interactiva</h2>
+        <p id="projectNote" hidden></p>
+        <div class="project-browser" id="projectBrowser">
+          <div class="project-toolbar">
+            <span class="project-domain" id="projectDomain"></span>
+            <div class="project-actions">
+              <button type="button" class="preview-control" id="reloadPreview">Recargar</button>
+              <button type="button" class="preview-control" id="fullscreenPreview" hidden>Pantalla completa</button>
+              <a class="preview-control preview-primary" id="openProject" target="_blank" rel="noopener noreferrer">Abrir aplicación ↗</a>
+            </div>
+          </div>
+          <iframe id="projectFrame" class="project-frame" title="Demostración interactiva" loading="lazy" allow="fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <p class="project-help">Si la aplicación no se muestra o alguna función no está disponible, ábrela en una pestaña independiente.</p>
+        <p id="previewStatus" role="status" class="project-help"></p>
+      </section>
+    </article>
+    <p id="projectNotFound" hidden>Este proyecto no está disponible. Regresa al portafolio para consultar los proyectos.</p>
+    <noscript><p>Activa JavaScript para consultar los detalles del proyecto.</p></noscript>
+  </main>
+  <button id="toggle-theme" aria-label="Cambiar modo oscuro/claro" title="Cambiar modo oscuro"></button>
+  <script src="js/script.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>
